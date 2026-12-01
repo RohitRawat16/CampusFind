@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | CampusFind</title>
+
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+
+<body>
+
+    <div class="admin-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>CampusFind</h2>
+                <p>Admin Panel</p>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <a href="#dashboard" class="active">
+                    <span>📊</span> Dashboard
+                </a>
+
+                <a href="#manage-items">
+                    <span>📦</span> Manage Items
+                </a>
+
+                <a href="index.html">
+                    <span>🏠</span> View Website
+                </a>
+
+                <button type="button" id="logoutBtn">Logout</button>
+                    <span>🚪</span> Logout
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>CampusFind</p>
+                <small>Admin Management System</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome to CampusFind Administration</p>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="admin-avatar">A</div>
+
+                    <div>
+                        <h4>Administrator</h4>
+                        <small>Admin Account</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD -->
+            <section id="dashboard" class="dashboard-section">
+
+                <div class="section-heading">
+                    <h1>Dashboard Overview</h1>
+                    <p>Monitor all lost and found reports.</p>
+                </div>
+
+
+                <!-- STATISTICS CARDS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon total-icon">📦</div>
+                        <div>
+                            <p>Total Items</p>
+                            <h2 id="totalItems">0</h2>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon lost-icon">🔍</div>
+                        <div>
+                            <p>Lost Items</p>
+                            <h2 id="lostItems">0</h2>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon found-icon">✅</div>
+                        <div>
+                            <p>Found Items</p>
+                            <h2 id="foundItems">0</h2>
+                        </div>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <div class="stat-icon resolved-icon">🎯</div>
+                        <div>
+                            <p>Resolved Items</p>
+                            <h2 id="resolvedItems">0</h2>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- RECENT ITEMS -->
+                <section id="manage-items" class="items-section">
+
+                    <div class="items-heading">
+
+                        <div>
+                            <h2>Manage Items</h2>
+                            <p>View and manage reported items.</p>
+                        </div>
+
+                        <button id="refreshBtn" class="refresh-btn">
+                            ↻ Refresh
+                        </button>
+
+                    </div>
+
+
+                    <!-- SEARCH -->
+                    <div class="table-controls">
+
+                        <input
+                            type="text"
+                            id="adminSearch"
+                            placeholder="Search item by name..."
+                        >
+
+                        <select id="typeFilter">
+                            <option value="All">All Items</option>
+                            <option value="Lost">Lost Items</option>
+                            <option value="Found">Found Items</option>
+                        </select>
+
+                    </div>
+
+
+                    <!-- TABLE -->
+                    <div class="table-container">
+
+                        <table>
+
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Item Name</th>
+                                    <th>Category</th>
+                                    <th>Type</th>
+                                    <th>Location</th>
+                                    <th>Date</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="adminItemsTable">
+
+                                <tr>
+                                    <td colspan="7" class="loading-message">
+                                        Loading items...
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+            <footer class="admin-footer">
+                <p>© 2026 CampusFind. Admin Dashboard.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

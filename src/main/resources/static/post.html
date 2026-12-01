@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Item | CampusFind</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Campus<span>Find</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lost.html">Lost Items</a></li>
+                <li><a href="found.html">Found Items</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="post.html" class="report-btn">Report Item</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <section class="report-section">
+
+        <div class="report-container">
+
+            <div class="report-heading">
+
+                <p class="section-tag">HELP YOUR CAMPUS COMMUNITY</p>
+
+                <h1>Report an Item</h1>
+
+                <p>
+                    Lost something or found something?
+                    Share the details with your campus community.
+                </p>
+
+            </div>
+
+            <form id="reportForm">
+
+                <div class="form-group">
+                    <label for="itemType">What do you want to report?</label>
+
+                    <select id="itemType" required>
+                        <option value="">Select item type</option>
+                        <option value="Lost">I Lost Something</option>
+                        <option value="Found">I Found Something</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemName">Item Name</label>
+
+                    <input type="text" id="itemName"
+                        placeholder="Example: Black Backpack" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Item Category</label>
+
+                    <select id="category" required>
+                        <option value="">Select category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Bags">Bags</option>
+                        <option value="Books">Books</option>
+                        <option value="Accessories">Accessories</option>
+                        <option value="Documents">Documents</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+
+                    <textarea id="description" rows="4"
+                        placeholder="Describe the item..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location</label>
+
+                    <input type="text" id="location"
+                        placeholder="Example: College Library" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemDate">Date of Lost / Found</label>
+
+                    <input type="date" id="itemDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contact">Contact Email</label>
+
+                    <input type="email" id="contact"
+                        placeholder="your@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemImage">Upload Item Image</label>
+
+                    <input type="file" id="itemImage" accept="image/*">
+
+                    <div id="imagePreview"></div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Report
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h2>Campus<span>Find</span></h2>
+
+        <p>Making campus life easier, one found item at a time.</p>
+
+        <p class="copyright">
+            © 2026 CampusFind. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

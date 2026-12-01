@@ -1,0 +1,407 @@
+
+/* =====================================
+   CAMPUSFIND ADMIN DASHBOARD
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+}
+
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    background: #172554;
+    color: white;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.logo {
+    padding: 0 12px 35px;
+    border-bottom: 1px solid #334477;
+}
+
+.logo h2 {
+    font-size: 25px;
+    letter-spacing: 0.5px;
+}
+
+.logo p {
+    color: #a5b4fc;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+.sidebar-nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    padding: 14px 13px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar-nav a span {
+    margin-right: 10px;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background: #2563eb;
+    color: white;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 20px 12px 0;
+    border-top: 1px solid #334477;
+}
+
+.sidebar-footer p {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.sidebar-footer small {
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+/* TOPBAR */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.topbar h2 {
+    font-size: 23px;
+}
+
+.topbar p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-avatar {
+    width: 43px;
+    height: 43px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.admin-profile h4 {
+    font-size: 13px;
+}
+
+.admin-profile small {
+    color: #64748b;
+    font-size: 11px;
+}
+
+/* DASHBOARD HEADING */
+
+.section-heading {
+    margin: 35px 0 22px;
+}
+
+.section-heading h1 {
+    font-size: 25px;
+}
+
+.section-heading p {
+    color: #64748b;
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+/* STATISTICS */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    padding: 23px 18px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    flex-shrink: 0;
+}
+
+.total-icon {
+    background: #dbeafe;
+}
+
+.lost-icon {
+    background: #fee2e2;
+}
+
+.found-icon {
+    background: #dcfce7;
+}
+
+.resolved-icon {
+    background: #fef3c7;
+}
+
+.stat-card p {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.stat-card h2 {
+    font-size: 25px;
+    margin-top: 7px;
+}
+
+/* ITEMS SECTION */
+
+.items-section {
+    background: white;
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.items-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.items-heading h2 {
+    font-size: 21px;
+}
+
+.items-heading p {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.refresh-btn {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.refresh-btn:hover {
+    background: #1d4ed8;
+}
+
+/* SEARCH AND FILTER */
+
+.table-controls {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0 20px;
+}
+
+.table-controls input,
+.table-controls select {
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    outline: none;
+    font-size: 13px;
+    background: white;
+}
+
+.table-controls input {
+    flex: 1;
+    min-width: 0;
+}
+
+.table-controls input:focus,
+.table-controls select:focus {
+    border-color: #2563eb;
+}
+
+/* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #f1f5f9;
+}
+
+th {
+    padding: 15px 12px;
+    font-size: 12px;
+    color: #475569;
+}
+
+td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 13px;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+.loading-message {
+    text-align: center;
+    color: #64748b;
+    padding: 30px;
+}
+
+/* FOOTER */
+
+.admin-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .admin-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .logo {
+        padding-bottom: 15px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .sidebar-nav a {
+        padding: 10px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .items-section {
+        padding: 15px;
+    }
+
+    .items-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .table-controls {
+        flex-direction: column;
+    }
+}

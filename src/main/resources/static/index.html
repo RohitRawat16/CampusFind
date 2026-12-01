@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusFind | Lost & Found</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                Campus<span>Find</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lost.html">Lost Items</a></li>
+                <li><a href="found.html">Found Items</a></li>
+                <li><a href="#how">How It Works</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="post.html" class="report-btn">Report Item</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">YOUR CAMPUS, YOUR COMMUNITY</p>
+
+            <h1>
+                Lost Something?
+                <br>
+                <span>Let's Find It.</span>
+            </h1>
+
+            <p class="hero-description">
+                CampusFind helps students find their lost belongings
+                and return found items to their rightful owners.
+            </p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for keys, books, bags..."
+                >
+
+                <button type="button" id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+            <div class="hero-buttons">
+                <a href="#lost" class="primary-btn">Explore Items</a>
+                <a href="#how" class="secondary-btn">How It Works</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATISTICS SECTION -->
+    <section class="items-section">
+
+        <div class="section-heading">
+            <p class="section-tag">CAMPUSFIND STATISTICS</p>
+            <h2>Our Community</h2>
+        </div>
+
+        <div class="items-container">
+
+            <div class="item-card">
+                <h3>Total Reports</h3>
+                <h2 id="totalCount">0</h2>
+            </div>
+
+            <div class="item-card">
+                <h3>Lost Items</h3>
+                <h2 id="lostCount">0</h2>
+            </div>
+
+            <div class="item-card">
+                <h3>Found Items</h3>
+                <h2 id="foundCount">0</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOST ITEMS SECTION -->
+    <section class="items-section" id="lost">
+
+        <div class="section-heading">
+            <p class="section-tag">MISSING BELONGINGS</p>
+            <h2>Recently Lost Items</h2>
+            <p>Find items reported missing by students.</p>
+        </div>
+
+        <div class="items-container" id="homeLostItems">
+            <p>Loading lost items...</p>
+        </div>
+
+    </section>
+
+
+    <!-- FOUND ITEMS SECTION -->
+    <section class="items-section found-section" id="found">
+
+        <div class="section-heading">
+            <p class="section-tag">HELP SOMEONE FIND</p>
+            <h2>Recently Found Items</h2>
+            <p>See belongings found by other students.</p>
+        </div>
+
+        <div class="items-container" id="homeFoundItems">
+            <p>Loading found items...</p>
+        </div>
+
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section" id="how">
+
+        <div class="section-heading">
+            <p class="section-tag">SIMPLE PROCESS</p>
+            <h2>How CampusFind Works</h2>
+            <p>Three simple steps to recover your belongings.</p>
+        </div>
+
+        <div class="steps-container">
+
+            <div class="step-card">
+                <div class="step-icon">📝</div>
+                <h3>Report an Item</h3>
+                <p>Report something you lost or found on campus.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-icon">🔍</div>
+                <h3>Search Items</h3>
+                <p>Explore reported items and find a possible match.</p>
+            </div>
+
+            <div class="step-card">
+                <div class="step-icon">🤝</div>
+                <h3>Get It Back</h3>
+                <p>Coordinate a safe return with the item's reporter.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Campus<span>Find</span></h2>
+
+        <p>Making campus life easier, one found item at a time.</p>
+
+        <p class="copyright">
+            © 2026 CampusFind. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

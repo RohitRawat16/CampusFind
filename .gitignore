@@ -1,0 +1,11 @@
+
+target/
+uploads/
+.env
+.env.*
+!.env.example
+application-local.properties
+*.log
+*.class
+.idea/
+.vscode/
